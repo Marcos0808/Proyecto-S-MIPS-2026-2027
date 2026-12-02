@@ -1,9 +1,9 @@
 # Proyecto: CPU Multiciclo S-MIPS
 
-**Estudiante:** Marcos Daniel Miranda Alvarez
-**Grupo:** C-211
-**Asignatura:** Arquitectura de Computadoras
-**Curso:** 2026-2027
+*  **Estudiante:** Marcos Daniel Miranda Alvarez
+*  **Grupo:** C-211
+*  **Asignatura:** Arquitectura de Computadoras
+*  **Curso:** 2026-2027
 
 ## Descripción
 Implementación de una CPU multiciclo que ejecuta el repertorio S-MIPS, desarrollada en **Logisim Evolution 5.0.0**. El diseño no utiliza entidades VHDL; está construido íntegramente con componentes nativos de Logisim.
