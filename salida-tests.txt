@@ -1,0 +1,14 @@
+Ejecutando 11 programas en la placa...
+OK    ..\programs\arithmetic.asm  (6477 ciclos)
+OK    ..\programs\array_sum.asm  (882 ciclos)
+OK    ..\programs\branches.asm  (891 ciclos)
+OK    ..\programs\gcd.asm  (2791 ciclos)
+OK    ..\programs\hello.asm  (271 ciclos)
+OK    ..\programs\memory.asm  (4923 ciclos)
+OK    ..\programs\multiply.asm  (1931 ciclos)
+OK    ..\tests\alu_test.asm  (78 ciclos)
+OK    ..\tests\branch_test.asm  (41 ciclos)
+OK    ..\tests\jump_test.asm  (32 ciclos)
+OK    ..\tests\mem_test.asm  (47 ciclos)
+
+11/11 correctos
